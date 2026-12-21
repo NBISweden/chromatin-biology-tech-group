@@ -4,7 +4,7 @@ Repository of chromatin biology tech group, mostly to document interesting paper
 
 Next meeting:
 
-4 December 2026
+15 January 2027
 14:00
 
-*Dania - single cell ATAC- + RNA-seq and motif analyses*
+*Louella - scDNA-me*
