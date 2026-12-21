@@ -2,7 +2,7 @@
 
 ## Planned
 
-* (early 2027?)
+## 15th January 2027
 
 *Louella*
 
